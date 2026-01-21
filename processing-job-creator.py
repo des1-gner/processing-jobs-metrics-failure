@@ -10,9 +10,9 @@ print("=== SageMaker Metrics Test: Fast vs Slow ===\n")
 print("Creating FAST job script...")
 with open('fast.py', 'w') as f:
     f.write("""
-print("ViBE - Starting config setup")
-print("ViBE - Config created successfully")
-print("ViBE - Configuration completed")
+print("OisinTest - Starting config setup")
+print("OisinTest - Config created successfully")
+print("OisinTest - Configuration completed")
 """)
 
 processor_fast = ScriptProcessor(
@@ -37,11 +37,11 @@ print("Creating SLOW job script...")
 with open('slow.py', 'w') as f:
     f.write("""
 import time
-print("ViBE - Starting long-running config setup")
-print("ViBE - Sleeping for 90 seconds...")
+print("OisinTest - Starting long-running config setup")
+print("OisinTest - Sleeping for 90 seconds...")
 time.sleep(90)
-print("ViBE - Config created successfully")
-print("ViBE - Configuration completed")
+print("OisinTest - Config created successfully")
+print("OisinTest - Configuration completed")
 """)
 
 processor_slow = ScriptProcessor(
